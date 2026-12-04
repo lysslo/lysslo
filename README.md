@@ -1,41 +1,23 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f2a44,100:6e56cf&height=220&section=header&text=lys&fontColor=e6edf3&fontSize=80&fontAlignY=40&desc=Full-stack%20developer%20%C2%B7%20Reverse%20engineer&descAlignY=62&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f2a44,100:6e56cf&height=220&section=header&text=lys&fontColor=e6edf3&fontSize=80&fontAlignY=40&desc=Professional%20button%20presser%20%C2%B7%20Part-time%20binary%20whisperer&descAlignY=62&descSize=18&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=8B7CF6&center=true&vCenter=true&width=600&lines=Building+web+platforms+for+game+communities;Discord+bots+and+backend+services;Reverse+engineering+and+protocol+analysis;iOS+tweak+development" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=8B7CF6&center=true&vCenter=true&width=600&lines=Writing+bots+that+never+sleep;Taking+apps+apart+to+see+what+is+inside;Shipping+websites+at+3am;Currently+breaking+something+on+purpose" alt="Typing animation" />
 </p>
 
 <br />
 
 ## About
 
-I build web platforms, Discord bots and backend services for online game communities, and I work on reverse engineering: client analysis, network protocols and native binaries. I care about fast, polished interfaces and tooling that holds up in production.
+I build websites and Discord bots for game communities, and when something is a black box I open it up to see how it works. If it runs, I have probably tried to decompile it.
 
 <br />
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>WzWUpdates</h3>
-      <p>Update tracking for Woozworld: a web dashboard and a Discord bot that surface new game content as it ships, backed by analysis of the game client and its network traffic.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://peanutsmp.com">PeanutSMP</a></h3>
-      <p>Web platform for the PeanutSMP Minecraft network: main site, wiki, store and live map, plus the Discord bots that run the community.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://wzwupdates.com"><img src="assets/wzwupdates.svg" width="49%" alt="WzWUpdates" /></a>
+  <a href="https://peanutsmp.com"><img src="assets/peanutsmp.svg" width="49%" alt="PeanutSMP" /></a>
+</p>
 
 <br />
 

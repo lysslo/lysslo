@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#2a1c0c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30363d"/><stop offset=".5" stop-color="#f2a541"/><stop offset="1" stop-color="#30363d"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#f2a541" stop-opacity=".35"/><stop offset="1" stop-color="#f2a541" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
+<clipPath id="clip"><rect x="2" y="2" width="436" height="226" rx="14"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.t{font-size:28px;font-weight:800;fill:#f0f6fc}
+.s{font-size:13px;fill:#8b949e;letter-spacing:2px;font-weight:600}
+.d{font-size:14px;fill:#c9d1d9}
+.p{font-size:11.5px;font-weight:600;fill:#f0f6fc}
+.v{font-size:13px;font-weight:700;fill:#f2a541}
+.in{opacity:0;animation:in .7s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.arrow{animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(4px)}}
+.dot{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+</style>
+<rect width="440" height="230" rx="16" fill="url(#edge)"/>
+<g clip-path="url(#clip)">
+<rect width="440" height="230" fill="url(#bg)"/>
+<rect width="440" height="230" fill="url(#grid)"/>
+<circle r="120" cy="40" fill="url(#glow)"><animate attributeName="cx" values="360;300;360" dur="8s" repeatCount="indefinite"/></circle>
+</g>
+<g class="in"><circle class="dot" cx="32" cy="36" r="4" fill="#f2a541"/><text class="s" x="44" y="41">LIVE</text></g>
+<text class="t in" x="28" y="82" style="animation-delay:.15s">PeanutSMP</text>
+<g class="in" style="animation-delay:.3s"><text class="d" x="28" y="110">Site, wiki, store and live map for the</text><text class="d" x="28" y="130">PeanutSMP Minecraft network.</text></g>
+<g class="in" style="animation-delay:.45s"><rect x="28" y="150" width="70" height="24" rx="12" fill="#c9d1d9" fill-opacity=".18" stroke="#c9d1d9" stroke-opacity=".6"/><text class="p" x="63" y="166" text-anchor="middle">Next.js</text><rect x="106.4" y="150" width="92" height="24" rx="12" fill="#3178c6" fill-opacity=".18" stroke="#3178c6" stroke-opacity=".6"/><text class="p" x="152" y="166" text-anchor="middle">TypeScript</text><rect x="206.4" y="150" width="49" height="24" rx="12" fill="#ed8b00" fill-opacity=".18" stroke="#ed8b00" stroke-opacity=".6"/><text class="p" x="231" y="166" text-anchor="middle">Java</text></g>
+<g class="in" style="animation-delay:.6s"><text class="v" x="28" y="206">peanutsmp.com</text><text class="v arrow" x="132.8" y="206">&#8594;</text></g>
+</svg>
